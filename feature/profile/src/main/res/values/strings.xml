@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Профиль</string>
+    <string name="profile_resume">Скачать резюме</string>
+    <string name="profile_resume_pending">Скачивание началось. Проверьте загрузки</string>
+    <string name="profile_resume_error">Не удалось скачать резюме</string>
+    <string name="profile_pdf_viewer_missing">No app is available to open the PDF.</string>
+    <string name="profile_save_error">Не удалось сохранить профиль.Попробуйте снова.</string>
+    <string name="profile_load_error">Не удалось загрузить профиль.</string>
+    <string name="profile_notifications_required">Разрешите показывать уведомления для сохранения напоминания.</string>
+    <string name="profile_exact_alarm_required">Разрешите установить будильник для сохранения напоминания.</string>
+    <string name="profile_reminder_error">Профиль сохранен, но напоминание поставить не удалось. Попробуйте снова.</string>
+    <string name="profile_camera_unavailable">Не удалось открыть камеру.</string>
+    <string name="profile_time_format">Используйте формат HH:mm.</string>
+    <string name="lesson_reminder_title">Время любимого занятия</string>
+    <string name="lesson_reminder_message">Время учиться, %1$s!</string>
+    <string name="lesson_reminder_channel">Напоминания</string>
+    <string name="lesson_reminder_default_name">Студент</string>
+</resources>

@@ -19,7 +19,7 @@ import androidx.compose.ui.unit.dp
 import org.koin.compose.viewmodel.koinViewModel
 import ru.arckontyr.rampractice.ui.list.CharacterCardView
 
-import ru.arckontyr.rampractice.domain.model.Character
+import ru.arckontyr.core.domain.model.Character
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun FavoriteListScreen(

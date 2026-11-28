@@ -9,9 +9,9 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
-import ru.arckontyr.rampractice.domain.model.Character
-import ru.arckontyr.rampractice.domain.model.filters.CharacterFilter
-import ru.arckontyr.rampractice.domain.usecases.AddFavoriteUseCase
+import ru.arckontyr.core.domain.model.Character
+import ru.arckontyr.core.domain.model.filters.CharacterFilter
+import ru.arckontyr.rampractice.domain.usecases.ToggleFavoriteUseCase
 import ru.arckontyr.rampractice.domain.usecases.GetCharactersUseCase
 import ru.arckontyr.rampractice.domain.usecases.GetFavoriteCharactersUseCase
 import ru.arckontyr.rampractice.domain.usecases.GetFiltersUseCase
@@ -22,7 +22,7 @@ class CharacterListViewModel(
     private val getCharacters: GetCharactersUseCase,
     private val getFavorite: GetFavoriteCharactersUseCase,
     private val getFilters: GetFiltersUseCase,
-    private val addFavorite: AddFavoriteUseCase,
+    private val toggleFavorite: ToggleFavoriteUseCase,
     private val badgeCache: FilterBadgeCache
 ) : ViewModel() {
 
@@ -56,6 +56,6 @@ class CharacterListViewModel(
     }
 
     fun onFavoriteClick(character: Character) {
-        viewModelScope.launch { addFavorite(character) }
+        viewModelScope.launch { toggleFavorite(character) }
     }
 }

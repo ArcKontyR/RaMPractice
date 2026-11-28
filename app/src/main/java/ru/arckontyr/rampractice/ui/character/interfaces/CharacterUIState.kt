@@ -1,6 +1,6 @@
 package ru.arckontyr.rampractice.ui.character.interfaces
 
-import ru.arckontyr.rampractice.domain.model.Character
+import ru.arckontyr.core.domain.model.Character
 sealed interface CharacterUIState {
     data object Loading : CharacterUIState
     data class Success(val character: Character) : CharacterUIState

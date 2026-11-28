@@ -8,9 +8,9 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-import ru.arckontyr.rampractice.data.enums.Gender
-import ru.arckontyr.rampractice.data.enums.Status
-import ru.arckontyr.rampractice.domain.model.filters.CharacterFilter
+import ru.arckontyr.core.domain.model.enums.Gender
+import ru.arckontyr.core.domain.model.enums.Status
+import ru.arckontyr.core.domain.model.filters.CharacterFilter
 import ru.arckontyr.rampractice.domain.usecases.GetFiltersUseCase
 import ru.arckontyr.rampractice.domain.usecases.SaveFiltersUseCase
 

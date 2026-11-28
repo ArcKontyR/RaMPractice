@@ -1,19 +1,12 @@
 package ru.arckontyr.rampractice.ui.navigation
 
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Icon
-import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.adaptive.navigationsuite.NavigationSuiteScaffold
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.saveable.rememberSaveable
-import androidx.compose.runtime.setValue
 import androidx.navigation.compose.rememberNavController
-import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.tooling.preview.PreviewScreenSizes
 import androidx.navigation.NavType
@@ -22,7 +15,9 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.navArgument
 import org.koin.compose.viewmodel.koinViewModel
-import org.koin.core.parameter.parametersOf
+import ru.arckontyr.profile.ui.EditProfileScreen
+import ru.arckontyr.profile.ui.ProfileScreen
+import ru.arckontyr.profile.ui.ProfileViewModel
 import ru.arckontyr.rampractice.ui.character.CharacterScreen
 import ru.arckontyr.rampractice.ui.character.CharacterViewModel
 import ru.arckontyr.rampractice.ui.favorite.FavoriteListScreen
@@ -31,9 +26,6 @@ import ru.arckontyr.rampractice.ui.filters.FilterScreen
 import ru.arckontyr.rampractice.ui.list.CharacterListScreen
 import ru.arckontyr.rampractice.ui.list.CharacterListViewModel
 import ru.arckontyr.rampractice.ui.navigation.enums.AppDestinations
-import ru.arckontyr.rampractice.ui.profile.EditProfileScreen
-import ru.arckontyr.rampractice.ui.profile.ProfileScreen
-import ru.arckontyr.rampractice.ui.profile.ProfileViewModel
 
 @PreviewScreenSizes
 @Composable

@@ -24,7 +24,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import ru.arckontyr.rampractice.domain.model.Character
+import ru.arckontyr.core.domain.model.Character
 import coil.compose.AsyncImage
 
 @Composable

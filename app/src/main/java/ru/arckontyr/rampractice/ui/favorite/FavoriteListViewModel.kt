@@ -9,7 +9,7 @@ import kotlinx.coroutines.launch
 import ru.arckontyr.rampractice.domain.usecases.GetFavoriteCharactersUseCase
 import ru.arckontyr.rampractice.domain.usecases.RemoveFavoriteUseCase
 import kotlin.collections.emptyList
-import ru.arckontyr.rampractice.domain.model.Character
+import ru.arckontyr.core.domain.model.Character
 
 class FavoriteListViewModel(
     private val getFavorites: GetFavoriteCharactersUseCase,

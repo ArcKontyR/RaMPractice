@@ -7,8 +7,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
-import ru.arckontyr.rampractice.domain.model.Character
-import ru.arckontyr.rampractice.domain.usecases.AddFavoriteUseCase
+import ru.arckontyr.core.domain.model.Character
 import ru.arckontyr.rampractice.domain.usecases.GetCharactersByIDUseCase
 import ru.arckontyr.rampractice.ui.character.interfaces.CharacterUIState
 import ru.arckontyr.rampractice.ui.navigation.Routes

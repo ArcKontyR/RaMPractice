@@ -1,8 +1,8 @@
 package ru.arckontyr.rampractice.domain.usecases
 
-import ru.arckontyr.rampractice.data.repository.CharacterRepository
-import ru.arckontyr.rampractice.domain.extensions.runSuspendCatching
-import ru.arckontyr.rampractice.domain.model.Character
+import ru.arckontyr.core.data.repository.CharacterRepository
+import ru.arckontyr.core.extensions.runSuspendCatching
+import ru.arckontyr.core.domain.model.Character
 
 class GetCharactersByIDUseCase(
     private val repository: CharacterRepository
