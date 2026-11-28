@@ -24,3 +24,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "RaMPractice"
 include(":app")
+include(":core")
+include(":feature:profile")
